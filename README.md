@@ -59,6 +59,26 @@ The project uses three instances to increase planning complexity progressively.
 
 The instances are designed to test whether the two battery models remain workable as the number of agents and environmental constraints increases.
 
+### Scenario diagrams
+
+The maps below show the locations, travel costs, charging hubs, delivery requirements, and special constraints for each problem instance.
+
+**Small instance**
+
+![Small problem map showing the depot, charging hub, and three sites.](diagrams/small_problem.png)
+
+**Medium instance**
+
+![Medium problem map showing two drones, two charging hubs, and a site that is unlocked by inspecting another site.](diagrams/medium_problem.png)
+
+**Large instance**
+
+![Large problem map showing west and east sectors connected by a bridge, with multiple drones and supply requirements.](diagrams/large_problem.png)
+
+**Large instance with one drone**
+
+![Large one-drone problem map showing the west and east sectors connected by a bridge.](diagrams/large_one_drone_prb.png)
+
 ## Planning and validation
 
 The project uses **Fast Downward** to solve the PDDL planning tasks and **VAL** to validate generated plans.
