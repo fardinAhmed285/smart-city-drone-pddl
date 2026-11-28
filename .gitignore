@@ -15,7 +15,6 @@ ENV/
 .idea/
 *.swp
 *.swo
-diagrams/
 # Operating system files
 .DS_Store
 Thumbs.db
